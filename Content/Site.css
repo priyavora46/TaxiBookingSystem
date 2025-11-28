@@ -1,0 +1,67 @@
+﻿/* GENERAL STYLES */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f2f4fa;
+}
+
+/* NAVBAR / HEADER */
+.header {
+    background: #F9A826;
+    padding: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+    .header h1 {
+        margin: 0;
+        color: white;
+        font-weight: 600;
+    }
+
+.nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+    .nav a:hover {
+        color: #000;
+    }
+
+/* SHARED WHITE BOX LAYOUT */
+.form-box {
+    width: 420px;
+    background: white;
+    padding: 30px;
+    margin: 60px auto;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* INPUTS AND BUTTONS */
+.inputbox {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: #F9A826;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+    .btn:hover {
+        background: #d4881d;
+    }

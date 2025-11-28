@@ -1,0 +1,50 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.Master.cs" Inherits="TaxiBookingSystem.SiteMaster" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title>Taxi Booking System</title>
+
+    <!-- Global CSS for all pages -->
+    <style>
+        body { margin:0; font-family:'Segoe UI'; background:#f2f4fa; }
+
+        /* Navbar */
+        .header { background:#F9A826; padding:18px; display:flex; justify-content:space-between; align-items:center; }
+        .header h1 { margin:0; color:white; font-weight:600; }
+        .nav a { color:white; margin-left:20px; text-decoration:none; font-weight:500; transition:.3s; }
+        .nav a:hover { color:#000; }
+
+        /* Shared white box layout */
+        .form-box {
+            width:420px; background:white; padding:30px; margin:60px auto;
+            border-radius:12px; box-shadow:0 0 15px rgba(0,0,0,.1);
+        }
+
+        .inputbox { width:100%; padding:12px; margin:10px 0; border:1px solid #ccc; border-radius:8px; }
+        .btn { width:100%; padding:12px; background:#F9A826; color:white; border:none; border-radius:8px; cursor:pointer; font-size:16px; }
+        .btn:hover { background:#d4881d; }
+    </style>
+
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server"></asp:ContentPlaceHolder>
+</head>
+
+<body>
+    <form id="form1" runat="server">
+
+        <div class="header">
+            <h1>Taxi Booking</h1>
+            <div class="nav">
+                <a href="Default.aspx">Home</a>
+                <a href="About.aspx">About</a>
+                <a href="Contact.aspx">Contact</a>
+                <a href="Login.aspx">Login</a>
+                <a href="Register.aspx">Register</a>
+            </div>
+        </div>
+
+        <asp:ContentPlaceHolder ID="MainContent" runat="server"></asp:ContentPlaceHolder>
+
+    </form>
+</body>
+</html>
